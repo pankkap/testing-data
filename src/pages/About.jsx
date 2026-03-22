@@ -24,7 +24,7 @@ export default function About() {
       </p>
 
       <h3>Created By:</h3>
-      <p>Pankaj Kapoor</p>
+      <p>Pankaj Kapoor-Head of Training, IILM University</p>
     </div>
   );
 }
